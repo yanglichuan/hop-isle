@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+<title>蹦蹦岛 Hop Isle</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="score">0</div>
+  <div id="best">最高 0</div>
+</div>
+
+<div id="menu" class="overlay">
+  <div class="panel">
+    <h1>蹦蹦岛</h1>
+    <p class="sub">Hop Isle</p>
+    <p class="tip">按住屏幕（或空格键）蓄力，松开起跳<br />跳到下一座小岛上，落在正中心有连击加分</p>
+    <button id="startBtn">开始游戏</button>
+  </div>
+</div>
+
+<div id="over" class="overlay hidden">
+  <div class="panel">
+    <p class="label">本局得分</p>
+    <p id="finalScore">0</p>
+    <p id="finalBest" class="label">最高 0</p>
+    <button id="restartBtn">再来一局</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
